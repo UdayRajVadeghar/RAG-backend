@@ -275,7 +275,7 @@ def send_simple_email_to_user(
 
 email_service_agent = Agent(
     name="email_service_agent",
-    model="gemini-2.5-flash",
+    model="gemini-3.5-flash-lite",
     description="Collects contact form fields and sends an email to Uday Raj.",
     instruction=(
     # High-level purpose
